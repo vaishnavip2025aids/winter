@@ -9,6 +9,9 @@ const Navbar = () => {
                 <Link to="/" className="text-white hover:text-cyan-300">
                     Home
                 </Link>
+                <Link to="/task" className="text-white hover:text-cyan-300">
+                    Task
+                </Link>
 
                 <Link to="/about" className="text-white hover:text-cyan-300">
                     About

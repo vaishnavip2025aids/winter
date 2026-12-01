@@ -2,10 +2,11 @@ const Task = require('../models/Task')
 
 const createTask = async (req, res, next) => {
     try {
-        const { title, description, priority } = req.body
+        const { title, description, status, priority } = req.body
         const task = Task.create({
             title,
             description,
+            status,
             priority
         })
         res.status(201).json({ msg: "task created", data: task })
