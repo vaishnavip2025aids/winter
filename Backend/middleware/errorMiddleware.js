@@ -1,7 +1,13 @@
+
 const errorHandler = (err, req, res, next) => {
-    console.log(err.stack);
-    res.status(err.statusCode || 500).json({
-        message: err.message || "Internal server error"
-    })
-}
-module.exports = errorHandler
+    console.error("Server Error:", err);
+
+    const statusCode = err.statusCode || 500;
+
+    res.status(statusCode).json({
+        success: false,
+        msg: err.message || "Internal server error"
+    });
+};
+
+module.exports = errorHandler;

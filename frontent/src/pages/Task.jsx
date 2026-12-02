@@ -83,7 +83,14 @@ const Task = () => {
 
         } catch (error) {
             console.error("Error saving task:", error);
-            alert("Unable to save task");
+            console.error("Server response:", error.response?.data);
+            console.error("Status code:", error.response?.status);
+
+            alert(
+                error.response?.data?.msg ||
+                error.response?.data?.message ||
+                "Unable to save task"
+            );
         }
     };
 
