@@ -10,6 +10,7 @@ import Contact from "./pages/Contact";
 import Task from "./pages/Task";
 import Products from "./pages/Products";
 import ProductDetails from "./pages/ProductDetails";
+import AIChat from "./pages/AIChat";
 
 import Login from "./components/Login";
 import Register from "./components/Register";
@@ -41,6 +42,9 @@ const App = () => {
         <Route path="/service" element={<Service />} />
 
         <Route path="/contact" element={<Contact />} />
+
+        <Route path="/ai" element={<AIChat />} />
+
 
         <Route path="/task" element={<Task />} />
 

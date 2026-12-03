@@ -22,10 +22,13 @@ app.use(cookieParser());
 const authRoutes = require("./routes/authRoutes");
 const taskRoutes = require("./routes/taskRoutes");
 const uploadRoutes = require("./routes/uploadRoutes");
-
+const aiRoutes = require("./routes/aiRoutes");
 app.use("/api/auth", authRoutes);
 app.use("/api/tasks", taskRoutes);
 app.use("/api", uploadRoutes);
+
+app.use("/api/ai", aiRoutes);
+
 
 // Test route
 app.get("/api", (req, res) => {

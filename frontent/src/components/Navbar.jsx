@@ -27,6 +27,10 @@ const Navbar = () => {
                     Service
                 </Link>
 
+                <Link to="/ai" className="text-white">
+                    AI
+                </Link>
+
                 <Link to="/contact" className="text-white">
                     Contact
                 </Link>
