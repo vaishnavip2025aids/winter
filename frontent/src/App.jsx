@@ -11,9 +11,11 @@ import Task from "./pages/Task";
 import Products from "./pages/Products";
 import ProductDetails from "./pages/ProductDetails";
 import AIChat from "./pages/AIChat";
+import Chat from "./components/Chat";
 
 import Login from "./components/Login";
 import Register from "./components/Register";
+
 
 const App = () => {
   const [user, setUser] = useState(null);
@@ -44,6 +46,9 @@ const App = () => {
         <Route path="/contact" element={<Contact />} />
 
         <Route path="/ai" element={<AIChat />} />
+
+        <Route path="/chat" element={<Chat />} />
+
 
 
         <Route path="/task" element={<Task />} />

@@ -35,6 +35,10 @@ const Navbar = () => {
                     Contact
                 </Link>
 
+                <Link to="/chat" className="text-white">
+                    Chat
+                </Link>
+
                 <Link to="/login" className="text-white">
                     Login
                 </Link>
