@@ -12,7 +12,7 @@ require("dotenv").config();
 const app = express();
 
 const corsOptions = {
-    origin: "http://localhost:5173",
+    origin: "https://winter-frontent.vercel.app/",
     credentials: true,
     methods: ["GET", "POST", "PUT", "DELETE"]
 };
@@ -49,7 +49,7 @@ const server = http.createServer(app);
 // Socket.IO
 const io = new Server(server, {
     cors: {
-        origin: "http://localhost:5173",
+        origin: "https://winter-frontent.vercel.app/",
         credentials: true,
         methods: ["GET", "POST"]
     }
