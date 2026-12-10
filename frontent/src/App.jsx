@@ -15,7 +15,8 @@ import Chat from "./components/Chat";
 
 import Login from "./components/Login";
 import Register from "./components/Register";
-
+import SocketDemo from "./SocketDemo";
+import SendMessage from "./SendMessage";
 
 const App = () => {
   const [user, setUser] = useState(null);
@@ -23,7 +24,8 @@ const App = () => {
   return (
     <>
       <Navbar />
-
+      <SendMessage />
+      <SocketDemo />
       <Routes>
         <Route path="/" element={<Home />} />
 

@@ -2,6 +2,7 @@ const openrouter = require('../config/openrouter')
 
 const askAi = async (req, res) => {
     try {
+        console.log(req.body);
         const { prompt } = req.body
         if (typeof prompt != 'string' || !prompt.trim()) {
             res.status(400).json({ message: "prompt is required" })
